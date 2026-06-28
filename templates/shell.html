@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>__TITLE__ — Sarvesh</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="bg-grid"   aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="nav">
+    <a href="/" class="nav-logo">sarvesh<span class="cursor-blink">_</span></a>
+    <nav>
+      <a href="/">home</a>
+      <a href="/blogs">blog</a>
+      <a href="https://github.com/Sarvesh-Mk" target="_blank" rel="noopener" class="nav-gh">github ↗</a>
+    </nav>
+  </header>
+  <main>
+    __BODY__
+  </main>
+  <script>
+    const observer = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+      { threshold: 0.1 }
+    );
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

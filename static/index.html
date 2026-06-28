@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarvesh</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <div class="bg-grid"    aria-hidden="true"></div>
+  <div class="scanlines"  aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="/" class="nav-logo">sarvesh<span class="cursor-blink">_</span></a>
+    <nav>
+      <a href="/">home</a>
+      <a href="/blogs">blog</a>
+      <a href="https://github.com/Sarvesh-Mk" target="_blank" rel="noopener" class="nav-gh">github ↗</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ── Hero ────────────────────────────────────── -->
+    <section class="hero" id="intro">
+      <div class="hero-text">
+        <h1 class="hero-headline hero-anim-2">
+          hey,<br>
+          I'm Sarvesh
+        </h1>
+        <p class="hero-deck hero-anim-3">
+          [your one-liner here — what you're about, what you're building, what drives you.]
+        </p>
+        <div class="hero-actions hero-anim-4">
+          <a href="#projects" class="btn-neon">view projects</a>
+          <a href="/blogs" class="btn-ghost">blog</a>
+          <a href="https://github.com/Sarvesh-Mk" target="_blank" rel="noopener" class="btn-ghost">github ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── About / Contact ─────────────────────────── -->
+    <section class="section" id="contact">
+      <h2 class="section-title reveal">about &amp; contact</h2>
+      <div class="about-block reveal">
+        <p class="about-text">[Write everything about yourself here — who you are, where you're from, what you build, what drives you, and how people can reach you.]</p>
+      </div>
+    </section>
+
+    <!-- ── Projects ────────────────────────────────── -->
+    <section class="section" id="projects">
+      <h2 class="section-title reveal">projects</h2>
+      <div class="cards">
+
+        <!-- MinecraftCloneC — isometric voxel cube -->
+        <a class="card neon-orange reveal" href="https://github.com/Sarvesh-Mk/MinecraftCloneC" target="_blank" rel="noopener">
+          <figure class="card-img">
+            <svg class="card-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+              <defs>
+                <filter id="g-mc" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="5" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <pattern id="pg-mc" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M24,0 L0,0 0,24" fill="none" stroke="#ff6b35" stroke-width="0.4" opacity="0.18"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="225" fill="#0d0600"/>
+              <rect width="400" height="225" fill="url(#pg-mc)"/>
+              <g class="svg-icon">
+                <!-- top face -->
+                <polygon points="200,50 290,96 200,142 110,96" fill="#1f0e00" stroke="#ff6b35" stroke-width="2" filter="url(#g-mc)"/>
+                <!-- left face -->
+                <polygon points="110,96 110,152 200,198 200,142" fill="#0d0500" stroke="#ff6b35" stroke-width="1.5" filter="url(#g-mc)"/>
+                <!-- right face -->
+                <polygon points="290,96 290,152 200,198 200,142" fill="#180c00" stroke="#ff6b35" stroke-width="1.5" filter="url(#g-mc)"/>
+                <!-- inner detail lines on top -->
+                <line x1="200" y1="50" x2="200" y2="142" stroke="#ff6b35" stroke-width="0.7" opacity="0.5"/>
+                <line x1="155" y1="73" x2="245" y2="119" stroke="#ff6b35" stroke-width="0.7" opacity="0.4"/>
+                <line x1="245" y1="73" x2="155" y2="119" stroke="#ff6b35" stroke-width="0.7" opacity="0.4"/>
+                <!-- vertical edge center -->
+                <line x1="200" y1="142" x2="200" y2="198" stroke="#ff6b35" stroke-width="0.7" opacity="0.5"/>
+              </g>
+            </svg>
+          </figure>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-name">MinecraftCloneC</span>
+              <span class="card-lang">C</span>
+            </div>
+            <p class="card-desc">A from-scratch Minecraft clone in C — custom renderer, chunk generation, voxel engine built from the ground up.</p>
+          </div>
+        </a>
+
+        <!-- legend_of_zelda — triforce -->
+        <a class="card neon-cyan reveal reveal-delay" href="https://github.com/Sarvesh-Mk/legend_of_zelda" target="_blank" rel="noopener">
+          <figure class="card-img">
+            <svg class="card-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+              <defs>
+                <filter id="g-z" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="6" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <pattern id="pg-z" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M24,0 L0,0 0,24" fill="none" stroke="#00e5ff" stroke-width="0.4" opacity="0.15"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="225" fill="#00080f"/>
+              <rect width="400" height="225" fill="url(#pg-z)"/>
+              <g class="svg-icon">
+                <!-- triforce: top triangle -->
+                <polygon points="200,42 170,108 230,108" fill="#001e28" stroke="#00e5ff" stroke-width="2.5" filter="url(#g-z)"/>
+                <!-- bottom-left triangle -->
+                <polygon points="135,175 165,108 200,175" fill="#001e28" stroke="#00e5ff" stroke-width="2.5" filter="url(#g-z)"/>
+                <!-- bottom-right triangle -->
+                <polygon points="265,175 235,108 200,175" fill="#001e28" stroke="#00e5ff" stroke-width="2.5" filter="url(#g-z)"/>
+                <!-- decorative glow dots at corners -->
+                <circle cx="200" cy="42" r="3" fill="#00e5ff" filter="url(#g-z)"/>
+                <circle cx="135" cy="175" r="3" fill="#00e5ff" filter="url(#g-z)"/>
+                <circle cx="265" cy="175" r="3" fill="#00e5ff" filter="url(#g-z)"/>
+              </g>
+            </svg>
+          </figure>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-name">legend_of_zelda</span>
+              <span class="card-lang">C</span>
+            </div>
+            <p class="card-desc">A Legend of Zelda demake — tile maps, top-down combat, and classic dungeon gameplay, all in C.</p>
+          </div>
+        </a>
+
+        <!-- MyPantry — shelves with jars -->
+        <a class="card neon-magenta reveal reveal-delay-2" href="https://github.com/Sarvesh-Mk/MyPantry" target="_blank" rel="noopener">
+          <figure class="card-img">
+            <svg class="card-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+              <defs>
+                <filter id="g-p" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="5" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <pattern id="pg-p" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M24,0 L0,0 0,24" fill="none" stroke="#ff2d78" stroke-width="0.4" opacity="0.14"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="225" fill="#0d0008"/>
+              <rect width="400" height="225" fill="url(#pg-p)"/>
+              <g class="svg-icon">
+                <!-- side walls -->
+                <line x1="95"  y1="30" x2="95"  y2="200" stroke="#ff2d78" stroke-width="2.5" filter="url(#g-p)"/>
+                <line x1="305" y1="30" x2="305" y2="200" stroke="#ff2d78" stroke-width="2.5" filter="url(#g-p)"/>
+                <!-- shelves -->
+                <rect x="95" y="92"  width="210" height="5" fill="#ff2d78" filter="url(#g-p)"/>
+                <rect x="95" y="148" width="210" height="5" fill="#ff2d78" filter="url(#g-p)"/>
+                <rect x="95" y="198" width="210" height="5" fill="#ff2d78" filter="url(#g-p)"/>
+                <!-- top shelf items -->
+                <rect x="110" y="62" width="22" height="30" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+                <rect x="143" y="68" width="18" height="24" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+                <rect x="172" y="60" width="26" height="32" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+                <rect x="210" y="65" width="20" height="27" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+                <rect x="242" y="58" width="30" height="34" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+                <!-- mid shelf items -->
+                <rect x="108" y="115" width="35" height="33" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+                <rect x="155" y="120" width="22" height="28" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+                <rect x="192" y="112" width="45" height="36" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+                <rect x="250" y="118" width="28" height="30" rx="3" fill="#1a0010" stroke="#ff2d78" stroke-width="1.5"/>
+              </g>
+            </svg>
+          </figure>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-name">MyPantry</span>
+              <span class="card-lang">JS</span>
+            </div>
+            <p class="card-desc">A pantry tracker web app — manage what's in your kitchen and cut down on food waste.</p>
+          </div>
+        </a>
+
+        <!-- hackclubSite — code editor window -->
+        <a class="card neon-green reveal" href="https://github.com/Sarvesh-Mk/hackclubSite" target="_blank" rel="noopener">
+          <figure class="card-img">
+            <svg class="card-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+              <defs>
+                <filter id="g-h" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="5" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <pattern id="pg-h" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M24,0 L0,0 0,24" fill="none" stroke="#39ff14" stroke-width="0.4" opacity="0.12"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="225" fill="#010d00"/>
+              <rect width="400" height="225" fill="url(#pg-h)"/>
+              <g class="svg-icon">
+                <!-- browser window -->
+                <rect x="55" y="30" width="290" height="170" rx="7" fill="#041200" stroke="#39ff14" stroke-width="2" filter="url(#g-h)"/>
+                <!-- title bar -->
+                <rect x="55" y="30" width="290" height="30" rx="7" fill="#072400" stroke="#39ff14" stroke-width="1.5"/>
+                <line x1="55" y1="60" x2="345" y2="60" stroke="#39ff14" stroke-width="1.5"/>
+                <!-- traffic dots -->
+                <circle cx="78"  cy="45" r="6" fill="#39ff14" opacity="0.7" filter="url(#g-h)"/>
+                <circle cx="100" cy="45" r="6" fill="#39ff14" opacity="0.4"/>
+                <circle cx="122" cy="45" r="6" fill="#39ff14" opacity="0.2"/>
+                <!-- url bar -->
+                <rect x="148" y="37" width="160" height="16" rx="3" fill="#040f02" stroke="#39ff14" stroke-width="1" opacity="0.6"/>
+                <!-- code: </> -->
+                <text x="200" y="148" text-anchor="middle" font-family="monospace" font-size="52" font-weight="bold" fill="#39ff14" filter="url(#g-h)">&lt;/&gt;</text>
+              </g>
+            </svg>
+          </figure>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-name">hackclubSite</span>
+              <span class="card-lang">JS</span>
+            </div>
+            <p class="card-desc">A forked remix of the Hack Club website — the Sarvy edition.</p>
+          </div>
+        </a>
+
+        <!-- tracking-14-a — network graph -->
+        <a class="card neon-blue reveal reveal-delay" href="https://github.com/mynteee/tracking-14-a" target="_blank" rel="noopener">
+          <figure class="card-img">
+            <svg class="card-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+              <defs>
+                <filter id="g-t" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="6" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <pattern id="pg-t" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M24,0 L0,0 0,24" fill="none" stroke="#4d9fff" stroke-width="0.4" opacity="0.15"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="225" fill="#00060f"/>
+              <rect width="400" height="225" fill="url(#pg-t)"/>
+              <g class="svg-icon">
+                <!-- edges -->
+                <line x1="120" y1="75"  x2="205" y2="45"  stroke="#4d9fff" stroke-width="1.5" opacity="0.55" filter="url(#g-t)"/>
+                <line x1="205" y1="45"  x2="295" y2="90"  stroke="#4d9fff" stroke-width="1.5" opacity="0.55"/>
+                <line x1="120" y1="75"  x2="155" y2="158" stroke="#4d9fff" stroke-width="1.5" opacity="0.55"/>
+                <line x1="295" y1="90"  x2="255" y2="168" stroke="#4d9fff" stroke-width="1.5" opacity="0.55"/>
+                <line x1="155" y1="158" x2="255" y2="168" stroke="#4d9fff" stroke-width="1.5" opacity="0.55"/>
+                <line x1="205" y1="45"  x2="155" y2="158" stroke="#4d9fff" stroke-width="1"   opacity="0.3"/>
+                <line x1="120" y1="75"  x2="255" y2="168" stroke="#4d9fff" stroke-width="1"   opacity="0.2"/>
+                <!-- nodes -->
+                <circle cx="205" cy="45"  r="11" fill="#001428" stroke="#4d9fff" stroke-width="2.5" filter="url(#g-t)"/>
+                <circle cx="120" cy="75"  r="8"  fill="#001428" stroke="#4d9fff" stroke-width="2"/>
+                <circle cx="295" cy="90"  r="8"  fill="#001428" stroke="#4d9fff" stroke-width="2"/>
+                <circle cx="155" cy="158" r="8"  fill="#001428" stroke="#4d9fff" stroke-width="2"/>
+                <circle cx="255" cy="168" r="11" fill="#001428" stroke="#4d9fff" stroke-width="2.5" filter="url(#g-t)"/>
+                <!-- pin on top node -->
+                <path d="M205,24 C197,24 190,31 190,40 C190,52 205,66 205,66 C205,66 220,52 220,40 C220,31 213,24 205,24Z" fill="#001428" stroke="#4d9fff" stroke-width="2" filter="url(#g-t)"/>
+                <circle cx="205" cy="40" r="4" fill="#4d9fff"/>
+                <!-- inner node dots -->
+                <circle cx="120" cy="75"  r="3" fill="#4d9fff" opacity="0.8"/>
+                <circle cx="295" cy="90"  r="3" fill="#4d9fff" opacity="0.8"/>
+                <circle cx="155" cy="158" r="3" fill="#4d9fff" opacity="0.8"/>
+                <circle cx="255" cy="168" r="3" fill="#4d9fff" opacity="0.8"/>
+              </g>
+            </svg>
+          </figure>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-name">tracking-14-a</span>
+              <span class="card-lang">TS</span>
+            </div>
+            <p class="card-desc">Collaborative TypeScript tracking application built with a teammate.</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const observer = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+      { threshold: 0.1 }
+    );
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
